@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BasicApp</string>
+    <string name="welcome">欢迎使用基础 APK 示例</string>
+    <string name="hint_name">在此输入你的姓名</string>
+    <string name="button_go">前往第二页</string>
+    <string name="button_back">返回</string>
+</resources>
